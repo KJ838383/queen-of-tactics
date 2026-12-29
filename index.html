@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Queen of Tactics: the CM 01/02 tactics league</title>
+<meta name="description" content="A league of Championship Manager 01/02 tactics: More than 300 tactics tested in Serie A with a big, a mid-table and a small club. The table, the downloads and a kit to test your own.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'><rect width='12' height='12' fill='%2300f'/><path fill='%23ff0' d='M1 3h1v1h1v1h1V4h1V3h2v1h1v1h1V4h1V3h1v5H1zM1 9h10v1H1z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#000;color:#fff;font:21px/1.3 VT323,"DejaVu Sans Mono",Consolas,Menlo,monospace;overflow-x:clip}
+a{color:#0ff}a:hover{color:#ff0}
+:focus-visible{outline:3px solid #ff0;outline-offset:2px}
+header{background:#00f;text-align:center;padding:26px 14px 20px}
+header h1{margin:0;color:#ff0;font-weight:400;font-size:clamp(50px,13vw,124px);line-height:.9;text-wrap:balance}
+header p{margin:12px auto 0;max-width:44em}
+.crown{display:block;width:96px;margin:0 auto 8px}
+nav{position:sticky;top:0;z-index:2;background:#000;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:2px solid #00f}
+nav a{padding:12px 4px;text-align:center;text-decoration:none;color:#000;font-size:clamp(17px,4.7vw,24px);line-height:1.1;display:grid;place-items:center}
+nav a:nth-child(1){background:#f33}nav a:nth-child(2){background:#0f0}nav a:nth-child(3){background:#ff0}nav a:nth-child(4){background:#0ff}
+nav a:hover{background:#fff;color:#000}
+main{max-width:1080px;margin:auto;padding:0 14px 70px}
+h2{font-weight:400;font-size:38px;line-height:1;margin:44px 0 12px;color:#0f0}
+h3{font-weight:400;font-size:26px;line-height:1.1;margin:30px 0 8px;color:#0ff}
+p{margin:0 0 14px;max-width:46em}
+.y{color:#ff0}.g{color:#0f0}.m{color:#f6f}.s{color:#bbb}
+dl{display:grid;grid-template-columns:minmax(0,1fr);margin:0;border-top:2px solid #00f}
+dl div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:2px 16px;padding:7px 0;border-bottom:2px solid #00f}
+dt{color:#0ff}dd{margin:0;display:flex;flex-wrap:wrap;gap:0 22px;overflow-wrap:anywhere}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+input,select,button{font:inherit;color:#fff;background:#000;border:2px solid #0ff;border-radius:0;padding:6px 10px;min-height:44px}
+input{flex:1 1 13em}
+.wide{overflow-x:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap}
+th{padding:0;border-bottom:2px solid #00f;font-weight:400;text-align:right}
+th button{border:0;padding:6px 7px;color:#0ff;min-height:40px;cursor:pointer;width:100%;text-align:inherit}
+th button:hover{color:#ff0}th[aria-sort] button{color:#ff0}
+td{padding:3px 7px;text-align:right}
+th:nth-child(2),td:nth-child(2),th:nth-child(12),td:nth-child(12),th:nth-child(13),td:nth-child(13){text-align:left}
+td:nth-child(2){white-space:normal;min-width:9.5em;max-width:17em;overflow-wrap:anywhere;line-height:1.1}
+td:first-child{color:#0ff}
+tr.d td{color:#0f0;text-align:left;padding-top:20px;font-size:26px}
+tr.o td{color:#f6f}tr.o a{color:#f6f}
+.t td:nth-child(n+3):nth-child(-n+11){font-variant-numeric:tabular-nums}
+ol,ul{margin:0 0 14px;padding-left:1.4em;max-width:46em}li{margin:0 0 8px}
+details{border-top:2px solid #00f;margin:0 0 14px}summary{cursor:pointer;padding:10px 0;color:#0ff}
+pre{margin:0 0 12px;font:inherit;line-height:1.15;overflow-x:auto}
+.pt{color:inherit}.kit{display:inline-block;background:#ff0;color:#000;text-decoration:none;font-size:30px;padding:10px 20px;margin:4px 0 14px}.kit:hover{background:#fff;color:#000}
+footer{border-top:2px solid #00f;padding-top:16px;margin-top:50px}
+@media(max-width:560px){dl div{grid-template-columns:minmax(0,1fr)}body{font-size:20px}td,th button{padding-left:4px;padding-right:4px}main{padding:0 10px 60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body data-lg="o">
+<header>
+<svg class="crown" viewBox="0 0 12 6" shape-rendering="crispEdges" aria-hidden="true"><path fill="#ff0" d="M0 0h1v1h1v1h2V1h1V0h2v1h1v1h2V1h1V0h1v4H0zM0 5h12v1H0z"/></svg>
+<h1>Queen of Tactics</h1>
+<p data-l="o">Which tactic is the best in Championship Manager 01/02? More than 300 of them play in the same league: Serie A, with a big, a mid-table and a small club, against the game's original AI tactics. The engine is 3.9.68 with the extra boost for high Positioning and Marking switched off.</p>
+</header>
+<nav aria-label="Sections"><a href="#honours">Honours</a><a href="#table">Table</a><a href="#how">How it works</a><a href="#test">Test yours</a></nav>
+<main>
+<section id="honours"><h2>Honours list</h2>
+<p>Updated 29 December 2026.<span data-l="o"> The first round has only just started: more than 300 tactics, 25 seasons each. The 4-2-3-1s went first, and the rest of the results will come out from the bottom up.</span> Click a tactic to download it.</p>
+<dl id="hon"></dl><p class="m" style="margin-top:12px" id="own"></p></section>
+<section id="table"><h2>The table</h2>
+<p>Average points from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error: in 19 cases out of 20 the tactic's real strength is within it. The more seasons, the smaller it gets. <span class="y">Yellow</span> is the best of all in that column, <span class="g">green</span> the top three. Click a column to sort by it, a tactic to download it, or its points to see every season it has played.</p>
+<div class="tools"><input id="q" type="search" placeholder="Tactic or creator" aria-label="Search for a tactic or a creator"><select id="bk" aria-label="Defenders"><option value="">Any defence</option><option value="4">Four at the back</option><option value="3">Three at the back</option><option value="2">Two or fewer</option></select><select id="fc" aria-label="Strikers"><option value="">Any attack</option><option value="1">One striker</option><option value="2">Two strikers</option><option value="3">Three or more</option></select></div>
+<p id="cnt" class="s" aria-live="polite"></p>
+<div class="wide"><table class="t"><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="s">Shape: defenders, defensive midfielders, midfielders, attacking midfielders, strikers. <span data-l="o"></span></p></section>
+<section id="how"><h2>How the league works</h2>
+<div data-l="o">
+<p>I wanted a league that's close to the game you actually play: a normal club in a strong league, and a tactic that's left alone from the first minute to the last. Here's everything I've set up, and why.</p>
+<h3>1. The league and the clubs</h3>
+<ul><li>It's Serie A 2001/02 on the original 3.9.68 database, with nothing cut out: 18 clubs and 34 rounds. I chose Italy because it's a strong league with no work permits and no limit on foreign players, so nobody is left out because of his passport.</li>
+<li>I run three clubs at once, and all three use the same tactic. By the CA of its best eleven <b>Milan</b> is second in the league, <b>Perugia</b> tenth and <b>Modena</b> last.</li>
+<li>The same opponents play differently against each of them. Milan's reputation is 10,000, and at a club above 7,500 nearly every visiting AI team starts on Defensive. So Milan has to break down packed defences, while teams go to Modena to win. Your own club will be there too after a few good seasons, so the big club's result also tells you how a tactic does once your club has grown.</li>
+<li>The game also keeps a <b>secret ranking</b> that no screen shows. When a season is set up, it puts the clubs in order by reputation, money and the strength of the squad. The first four attack more against everybody below them, and while a club is higher in the table than in this ranking, its reputation goes up. Milan is third here, Perugia tenth and Modena last. The whole ranking is in the spoiler below.</li>
+<li>The other 15 clubs use the original AI tactics from the game. Their managers choose the formation and change the settings during the match, just as they do in your career. They are the Serie A managers of 2001. To see whether the table only works against them, I also played two tactics, my own and lerio2's Headless Diamond, against managers from England, Spain and Germany. Both got a few more points there, and the gap between them hardly changed.</li>
+</ul>
+<details><summary>All 18 clubs: secret ranking, reputation and CA of the best eleven</summary><pre> 1 Juventus     10,000   170
+ 2 Inter         9,500   172
+ 3 Milan        10,000   170   (my club)
+ 4 Roma          9,000   169
+ 5 Lazio         9,500   155
+ 6 Parma         8,000   156
+ 7 Atalanta      7,500   143
+ 8 Bologna       7,000   147
+ 9 Udinese       7,000   134
+10 Perugia       6,500   136   (my club)
+11 Brescia       6,500   131
+12 Torino        6,000   128
+13 Piacenza      6,000   132
+14 Reggina       4,500   130
+15 Chievo        5,500   144
+16 Como          3,500   124
+17 Empoli        5,000   121
+18 Modena        3,500   115   (my club)</pre></details>
+<h3>2. What counts</h3>
+<ul><li>Only league points, and only from matches against AI clubs. My three clubs also play each other, but with the same tactic on both sides those matches tell us nothing. That leaves 30 for each club, 15 at home and 15 away.</li>
+<li>The table shows the average of the three clubs, and next to it each club on its own.</li>
+<li>Why points and not goals? A team that's three goals up slows down by itself: the engine makes every shot weaker, and in my matches there were about 30% fewer of them. So the better a tactic is, the more its goals understate it.</li>
+<li>Every tactic plays 25 seasons first. Those that are above the 92nd place, or no more than about a point below it, play on to 100, and so do the ten best in each cup.</li>
+<li><b>The cups.</b> The table looks for the best all-rounder, but a tactic can be the best of all at one job and only average at the rest. So there are six cups as well: each of the three clubs has one at home and one away. That's 15 matches a season, so 45 points are the maximum. After 100 seasons the margin of error in a cup is 0.5 to 0.9 points.</li>
+<li>Luck never goes away completely. The ± next to the points shows how much of it can still be in there: about 1 point after 25 seasons and half a point after 100. In 19 cases out of 20 the tactic's real strength is within it. So two tactics less than a point apart are practically level.</li>
+<li>You don't have to take my word for any of it. Every season and every match of every tactic is on <a href="https://github.com/KJ838383/queen-of-tactics/tree/main/tactics">GitHub</a>, just as the game saved it. With the tuning kit you can also play any of them yourself and compare.</li>
+</ul>
+<h3>3. The same world every time</h3>
+<ul><li>Every season starts from the same save on 29 July 2001. Each tactic gets the same players, the same fixtures and the same opponents, so only the tactic and luck make the difference.</li>
+<li>Switched off: transfers, training and player development during the season, job offers for me and changes in my staff. The AI clubs don't go over their squads every few weeks either, so a key player or a backup there keeps that role all season.</li>
+<li>Still on, as in any career: injuries, suspensions, tiredness, morale, form and reputation. AI managers can be sacked too.</li>
+</ul>
+<h3>4. The squads</h3>
+<ul><li>Each club keeps the 20 first-team players that the game picks for it. I haven't touched their ability or attributes.</li>
+<li>I've added 34 players from the clubs' own reserves: 12 at Milan, 10 at Perugia and 12 at Modena. If one of them was too weak, I raised his CA to a bit below the club's bench (140, 105 and 90), so he's third or fourth choice.</li>
+<li>Where a club still had too few players for a position, I gave somebody a rating of 15 there, the lowest that counts as natural. He's always weaker than the natural players already at the club, so he doesn't push anybody out.</li>
+<li>Why? Milan's own first team, for example, has nobody who can play DMR without a big penalty. In your career you'd buy a player or pick another tactic, so a tactic shouldn't lose points here just for that. Now each club has a natural player for every position in all of the 2,600 or so tactics I took from Spectral's archive, and nearly always a natural substitute too.</li>
+<li>One position needed more than a rating: the central attacking midfielder, so AMCL, AMC and AMCR. Everywhere else a player pays only for the rating of his own position. A central AM pays for two, because the game multiplies his Attacking Midfielder rating by his Attacker rating. A pure playmaker like Milan's Rui Costa has 20 and 1, so the game treats him almost as if he'd never played there, and the assistant doesn't notice. In this league a tactic with three AMCs lost almost 2 points to this, and one with a single AMC a bit less than 1.</li>
+<li>I could have raised Attacker, but then the same players would have turned up as strikers in other tactics. So I've changed the rule and not the players: at my three clubs a central AM pays only for his Attacking Midfielder rating, just like everybody else for his own position. The line-ups are the same as before, and the AI clubs still play by the original rule.</li>
+</ul>
+<h3>5. Players as they are later in a career</h3>
+<ul><li>In a new game it takes the players a good two seasons to get everything out of their training. Careers last much longer than that, so here everybody is already there on the first day. In a match that's worth about 2 to 2.5 points in Positioning, Marking, Tackling, Finishing and Passing, and about 2 in Pace and Stamina, compared with a player who doesn't train.</li>
+<li>A new game also starts with a lot of unhappy players, and unhappiness lowers a player's CA in matches. I've brought it down to the level of a game that's been running for years.</li>
+</ul>
+<h3>6. The staff</h3>
+<ul><li>My three clubs have the same assistant manager, with 20 for judging ability and potential and neutral preferences. With different ones I'd be testing assistants, not tactics.</li>
+<li>My three managers, Jack Strong (Milan), Jack Middle (Perugia) and Jack Weak (Modena), have 20 for both as well. That matters, because the assistant only picks the eleven. Who comes on during the match depends on how well the manager judges his players. In an earlier version of the league they had 3, 9 and 11, and the best tactics scored almost 3 points less.</li>
+<li>Each of the three has a physio with 20 for Physiotherapy.</li>
+</ul>
+<h3>7. Friendlies instead of cups and internationals</h3>
+<ul><li>Apart from the Super Cup, only the league is played, which makes a season much quicker. But cups and internationals tire the players, so all 18 clubs play friendlies in their place: 182 for the cups and 33 for internationals. Another 47 are ordinary pre-season ones.</li>
+<li>The numbers come from five full seasons of a normal game, and the opponents are about as strong as the ones the clubs met in the real cups. In the first version of the league 16 of the early European ones were against clubs that were too weak. I've changed that since, and six tactics played again showed no difference.</li>
+<li>The game treats a friendly as the least important match there is. Bigger clubs rest their regulars, and the result hardly changes the club's reputation. So I've given each cup friendly the rank of the cup it replaces: Coppa Italia, UEFA Cup, Champions League or Intertoto. Now the teams are rotated as if it were that cup, and the result counts for reputation the same way.</li>
+<li>Clubs gain and lose reputation all season, as in a normal game, and nearly all of it comes from the league. In a season I checked, Perugia went up from 6,500 to 7,341 and Modena from 3,500 to 4,821, while Milan stayed at the maximum, 10,000. The next season starts from the same save, so everybody is back where they started.</li>
+<li>I've checked if the players get as tired as they should. Milan's regulars play 1,765 minutes outside the league here and 1,640 in a normal game, Perugia's 567 and 590, Modena's 416 and 453.</li>
+</ul>
+<details><summary>Friendlies for each club</summary>Milan 29, Juventus 28, Parma 27, Roma 26, Lazio 25, Inter 23, Brescia 13, Perugia 11, Atalanta 10, Chievo 10, Bologna 9, Como 9, Reggina 9, Udinese 9, Empoli 6, Modena 6, Piacenza 6, Torino 6. Three or fewer of them are played before the season.</details>
+<h3>8. The match</h3>
+<ul><li>Nobody touches the tactic. When you go on holiday, the assistant changes your mentality, Counter Attack, Men Behind Ball and Forward Runs before and during every match. Here he can't, and the engine treats the team as if you were in charge yourself.</li>
+<li>The assistant does pick the eleven, and he picks it the same way for every tactic.</li>
+<li>Substitutions follow one fixed rule. Five from a bench of nine are allowed (the patch you know from Nick's patcher). In the 56th minute the two most tired outfield players come off. From the 61st the game decides if another one should follow, and from the 75th one more goes if his condition is below 85%. One or two are always kept back for injuries and red cards. It works out at about three a match.</li>
+<li>After a red card a substitute takes over the position, and a striker or an attacking midfielder makes way for him. If the player sent off was a striker or an AMC, nobody comes on.</li>
+</ul>
+<h3>9. The match engine</h3>
+<ul><li>It's the 3.9.68 engine with three small patches. One is agevak's and removes the extra boost for high Positioning and Marking. The second is UnlockYourCreativity, which repairs a bug with Creativity. The third is my own and only changes what a central attacking midfielder pays for at my three clubs (see point 4).</li>
+<li>I've also played five tactics with the boost switched back on. All of them lost 2 to 3.5 points, and the order stayed the same except for two that were level anyway.</li>
+<li>The goal-kick bug described by lerio2 is still there, just as in your game.</li>
+</ul>
+<h3>10. What the league can't tell you</h3>
+<ul><li>How a tactic does with your own players, so try it before you judge it.</li>
+<li>How it does on the October 2026 update. The new AI tactics are tougher, and most of the tactics I've tried on it scored 10 to 13% fewer points.</li>
+<li>How good it can be with a better eleven. The assistant picks the best players he can see, and they aren't always the ones who suit the tactic.</li>
+<li>How your own AMC will do. In your game the original rule still applies, so look for one who's natural as an attacker too. With a pure playmaker there, expect a bit less than the table shows.</li>
+</ul>
+<h3>11. Your tactics and mine</h3>
+<ul><li>Most of the tactics come from Spectral's great archive. As soon as the first round is over, I'll open a separate thread where you can send in yours. One at a time then, please, because my laptop has to play all of these seasons :)</li>
+<li><b>Ambush</b> is my own, and there's more about it in <a href="https://champman0102.co.uk/viewtopic.php?t=11259">its own thread</a>. It plays the same seasons as all the others, but it isn't in the table yet: I built it in a very similar setup, so it's had home advantage, and I'd like yours to go first. It joins in the final, where everybody starts again from zero. But now that the new findings and my tools are there for everybody, anybody can try to build a stronger one.</li>
+</ul></div>
+</section>
+<section id="test"><h2>Test your tactic</h2>
+<p>The tuning kit plays your tactics in this league on your own computer, with the same save and the same rules. You'll need Windows and any installation of CM 01/02.</p>
+<p><a class="kit" href="kit/QueenOfTactics_kit.zip">Kit for the original database (7 MB)</a> <a class="kit" href="kit/QueenOfTactics_kit_October2026.zip">Kit for the October 2026 update (8 MB)</a></p>
+<ol><li>Unzip it into a folder of its own.</li><li>Put your .tct files into the "tactics" folder.</li><li>Run START.bat. It copies your game, puts the tactics into the save and starts playing.</li><li>Run RESULTS.bat to see the points.</li></ol>
+<p>With four games going at once you get the first result after about five minutes. Happy with it? As soon as the first round is over, you can send it in on the forum, and I'll play it in the league.</p></section>
+<footer><p>Made by KJ838383 for <a href="https://champman0102.co.uk/">champman0102.co.uk</a>. Most of the tactics come from <a href="https://nakrek.github.io/cm0102-tactic-benchmark/">Spectral's archive</a>, and all of them belong to their creators. <span data-l="o">The table is also here as a <a href="data/league.csv">CSV file</a></span>, and <a href="https://github.com/KJ838383/queen-of-tactics/tree/main/tactics">every season of every tactic</a> is on GitHub.</p></footer>
+</main>
+<script>
+const LG={o:{T:[],D:[[1,"First round so far, 25 seasons each"]],num:0,od:2}};
+{
+const $=i=>document.getElementById(i),C=[["i","#"],["n","Tactic"],["p","Points"],["s","Seasons"],["b","Big"],["m","Mid"],["l","Sml"],["h","Home"],["a","Away"],["gf","For"],["ga","Agst"],["sh","Shape"],["c","Creator"]];
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},f1=x=>x.toFixed(1);
+const link=(r,cls)=>{const a=el("a",r.n,cls);a.href="tactics/"+encodeURIComponent(r.f.slice(0,-4))+"/"+encodeURIComponent(r.f);a.download=r.f;return a};
+const H=[["The one to beat",r=>r.i==0,"p",2,"m"],["Champion",r=>r.i>0,"p",3],["Big club, home","",0,3],["Big club, away","",1,3],["Mid-table club, home","",2,3],["Mid-table club, away","",3,3],["Small club, home","",4,3],["Small club, away","",5,3],["Golden Boot","","gf",3],["Golden Glove","","ga",3],["Back four",r=>r.bk==4,"p",3],["Back three",r=>r.bk==3,"p",3],["Back two",r=>r.bk==2,"p",3],["Three strikers",r=>r.fc==3,"p",3],["Two strikers",r=>r.fc==2,"p",3],["One striker",r=>r.fc==1,"p",3]];
+let G,L,best,key="i",dir=1;
+const min=(...p)=>{for(const n of p){const q=L.filter(r=>r.s>=n);if(q.length)return q}return L},val=(r,k)=>typeof k=="number"?r.k[k]:r[k]; // cups: the 500-season final if it has been played, the rest: 100 seasons
+const honours=()=>{$("hon").replaceChildren();
+if(G.od>1){$("own").textContent="The honours list comes with the last results, when the Premier Division is out.";return}
+for(const[t,f,k,n,cls]of H){const w=el("div"),dd=el("dd"),cup=typeof k=="number",q=(t=="The one to beat"?G.T.filter(f):(cup?min(500,100):min(100)).filter(f||(()=>1))).sort((x,y)=>k=="ga"?x[k]-y[k]:val(y,k)-val(x,k)).slice(0,n);if(!q.length)continue;
+q.forEach(r=>{const s=el("span",null,cls);s.append(link(r,cls||(Math.abs(val(r,k)-val(q[0],k))<.005?"y":"")),(cls?"* ":" ")+(k=="gf"?r[k].toFixed(0):f1(val(r,k)))+(cup?" ("+(r.i>G.num?"Regional Leagues":"#"+r.i)+")":""));dd.append(s)});w.append(el("dt",t),dd);$("hon").append(w)}
+const my=L.find(r=>r.c=="KJ838383");
+$("own").textContent=(G.T.some(r=>r.i==0)?"* My own, built in the original league, so out of competition.":my?my.n+" is my own. I built it in a very similar setup, so it's had home advantage.":"My own tactic isn't in the table yet. Yours go first, and it joins in the final.")+" The six cups are for each club at home and away, points out of 45, with the place in the league in brackets."+(L.some(r=>r.s>=500)?"":" Their finals, with 500 new seasons, are still to come.")+" Golden Boot and Glove: goals scored and conceded in 30 matches."};
+C.forEach(([k,t])=>{const h=el("th"),b=el("button",t);b.type="button";b.onclick=()=>{if(key==k)dir=-dir;else{key=k;dir=["i","n","ga","sh","c"].includes(k)?1:-1}draw()};h.append(b);h.scope="col";$("hd").append(h)});
+const draw=()=>{const q=$("q").value.trim().toLowerCase(),bk=$("bk").value,fc=$("fc").value;
+const R=G.T.filter(r=>(!q||(r.n+" "+r.c).toLowerCase().includes(q))&&(!bk||(bk=="2"?r.bk<=2:r.bk==bk))&&(!fc||(fc=="3"?r.fc>=3:r.fc==fc))).sort((x,y)=>{const a=x[key],b=y[key];return dir*(typeof a=="string"?a.localeCompare(b,"en",{numeric:true,sensitivity:"base"}):a-b)||x.i-y.i});
+[...$("hd").children].forEach((h,j)=>{if(C[j][0]==key)h.setAttribute("aria-sort",dir>0?"ascending":"descending");else h.removeAttribute("aria-sort")});
+const tb=document.createDocumentFragment();let last="";
+for(const r of R){if(key=="i"&&dir>0&&r.i>0){const d=G.D.filter(z=>r.i>=z[0]).pop()[1];if(d!=last){last=d;const tr=el("tr",null,"d"),td=el("td",d);td.colSpan=C.length;tr.append(td);tb.append(tr)}}
+const tr=el("tr",null,r.i?"":"o");
+for(const[k]of C){const td=el("td");
+if(k=="i")td.textContent=r.i==0?"*":r.i>G.num?"":r.i;else if(k=="n")td.append(link(r));
+else if(k=="c"){if(r.u){const a=el("a",r.c=="?"?"forum":r.c);a.href=r.u;td.append(a)}else td.textContent=r.c}
+else if(k=="sh"||k=="s")td.textContent=r[k];else{if(k=="p"){const a=el("a",f1(r.p)+" (±"+f1(r.e)+")","pt");a.href="https://github.com/KJ838383/queen-of-tactics/tree/main/tactics/"+encodeURIComponent(r.f.slice(0,-4));td.append(a)}else td.textContent=k=="gf"||k=="ga"?r[k].toFixed(0):f1(r[k]);if(r.i>0&&best[k]){const up=k=="ga"?-1:1;if(up*(r[k]-best[k][0])>-.005)td.className="y";else if(up*(r[k]-best[k][1])>-.005)td.className="g"}}
+tr.append(td)}tb.append(tr)}
+$("tb").replaceChildren(tb);$("cnt").textContent=R.length==G.T.length?"":R.length+" of "+G.T.length+" tactics"};
+const show=x=>{G=LG[x];L=G.T.filter(r=>r.i>0);best={};for(const k of["p","b","m","l","h","a","gf","ga"]){const v=L.map(r=>r[k]).sort((x,y)=>k=="ga"?x-y:y-x);best[k]=[v[0],v[Math.min(2,v.length-1)]]}
+document.body.dataset.lg=x;document.querySelectorAll("[data-s]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==x));honours();draw()};
+$("q").oninput=$("bk").onchange=$("fc").onchange=draw;
+document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{show(b.dataset.s);history.replaceState(null,"",(b.dataset.s=="u"?"?league=2026":location.pathname)+location.hash)});
+show(LG.u&&new URLSearchParams(location.search).get("league")=="2026"?"u":"o");
+}
+</script>
+</body></html>
