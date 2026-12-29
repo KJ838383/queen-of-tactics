@@ -10,8 +10,17 @@ The first round has only just started: more than 300 tactics, 25 seasons each. T
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
+| 1 | [4231_Tapani Iodine](tactics/4231_Tapani%20Iodine/4231_Tapani%20Iodine.tct) | onur8181 | 71.3 (±1.3) | 25 | 82.9 | 69.4 | 61.7 |
+| 2 | [4231_att](tactics/4231_att/4231_att.tct) | onur8181 | 71.2 (±1.2) | 24 | 82.5 | 68.6 | 62.5 |
+| 3 | [4-2-3-1_tsc](tactics/4-2-3-1_tsc/4-2-3-1_tsc.tct) | onur8181 | 70.7 (±1.2) | 25 | 83.2 | 69.8 | 59.2 |
+| 4 | [4-2-3-1 kgp](tactics/4-2-3-1%20kgp/4-2-3-1%20kgp.tct) | alex91 | 70.4 (±1.2) | 25 | 84.8 | 68.6 | 57.7 |
+| 5 | [4-2-3-1_false 9](tactics/4-2-3-1_false%209/4-2-3-1_false%209.tct) | onur8181 | 70.2 (±1.2) | 25 | 81.2 | 71.8 | 57.5 |
+| 6 | [4-2-3-1_Classic](tactics/4-2-3-1_Classic/4-2-3-1_Classic.tct) | onur8181 | 69.7 (±1.1) | 24 | 81.6 | 69.1 | 58.3 |
+| 7 | [Rabuja 4-2-3-1](tactics/Rabuja%204-2-3-1/Rabuja%204-2-3-1.tct) | RABUJA | 69.6 (±1.6) | 24 | 83.5 | 68.8 | 56.4 |
+| 8 | [4-2-3-1 EA](tactics/4-2-3-1%20EA/4-2-3-1%20EA.tct) | scemoka | 68.1 (±1.3) | 25 | 80.6 | 68.2 | 55.4 |
+| 9 | [4-2-3-1_basic](tactics/4-2-3-1_basic/4-2-3-1_basic.tct) | onur8181 | 68.1 (±1.4) | 23 | 81.6 | 66.8 | 55.8 |
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 29 December 2026, 0 of more than 300 tactics.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 29 December 2026, 9 of more than 300 tactics.
 
 ## Test your own tactic
 
