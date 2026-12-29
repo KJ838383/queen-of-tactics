@@ -9,13 +9,13 @@ Points and goals are averages from the 30 league matches a season against AI clu
 
 ## Original database
 
-**70.4 points (±1.2)** in 25 seasons.
+**70.7 points (±0.9)** in 50 seasons.
 
 | Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Milan | 84.8 | 42.7 | 42.1 | 109.9 | 19.1 | 1.0 | 25 |
-| Perugia | 68.6 | 34.6 | 34.0 | 83.1 | 35.8 | 2.6 | 0 |
-| Modena | 57.7 | 29.6 | 28.1 | 70.0 | 40.5 | 6.0 | 0 |
+| Milan | 84.7 | 42.4 | 42.3 | 110.1 | 19.3 | 1.0 | 49 |
+| Perugia | 68.7 | 34.6 | 34.1 | 84.2 | 36.5 | 2.7 | 1 |
+| Modena | 58.6 | 30.0 | 28.6 | 69.6 | 40.2 | 5.8 | 0 |
 
 * [Every season](4-2-3-1%20kgp.csv)
 * [Every match, with the scorers, just as the game saved it](4-2-3-1%20kgp_matches.zip)
