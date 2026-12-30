@@ -1,12 +1,51 @@
 place,tactic,creator,shape,seasons,points,error,milan,udinese,frosinone,home,away,milan_home,milan_away,udinese_home,udinese_away,frosinone_home,frosinone_away,goals_for,goals_against,file,forum
-1,1-3-3w-3-0 Headless Diamond v3,lerio2,1-3-3-3-0,138,76.78,0.5,81.5,76.7,72.1,37.7,39.1,40.5,41.0,37.6,39.1,34.9,37.2,108.64,35.25,tactics/1-3-3w-3-0 Headless Diamond v3/1-3-3w-3-0 Headless Diamond v3.tct,https://champman0102.co.uk/viewtopic.php?p=176492#p176492
+1,1-3-3w-3-0 Headless Diamond v2,lerio2,1-3-3-3-0,138,76.78,0.5,81.5,76.7,72.1,37.7,39.1,40.5,41.0,37.6,39.1,34.9,37.2,108.64,35.25,tactics/1-3-3w-3-0 Headless Diamond v2/1-3-3w-3-0 Headless Diamond v2.tct,https://champman0102.co.uk/viewtopic.php?p=176492#p176492
 2,Ambush Unleashed,KJ838383,3-1-3-1-2,146,75.468,0.5,81.0,75.0,70.4,37.7,37.8,40.6,40.4,37.2,37.7,35.2,35.2,111.71,39.26,tactics/Ambush Unleashed/Ambush Unleashed.tct,https://champman0102.co.uk/viewtopic.php?t=11278
-3,4231_att,onur8181,4-0-2-3-1,25,65.227,1.4,73.6,63.2,58.8,33.6,31.7,37.9,35.8,32.3,31.0,30.6,28.2,76.65,35.43,tactics/4231_att/4231_att.tct,https://champman0102.co.uk/viewtopic.php?p=172287#p172287
-4,4231_Tapani Iodine,onur8181,4-0-2-3-1,25,65.093,1.5,71.7,65.6,58.0,34.0,31.1,38.1,33.6,33.6,32.0,30.2,27.8,72.45,31.73,tactics/4231_Tapani Iodine/4231_Tapani Iodine.tct,https://champman0102.co.uk/viewtopic.php?p=167823#p167823
-5,Rabuja 4-2-3-1,RABUJA,4-2-3-0-1,25,64.88,1.2,72.6,64.5,57.6,33.8,31.0,38.1,34.5,33.5,31.0,29.9,27.6,70.65,31.28,tactics/Rabuja 4-2-3-1/Rabuja 4-2-3-1.tct,https://champman0102.co.uk/viewtopic.php?p=82292#p82292
-6,4-2-3-1_false 9,onur8181,4-0-4-1-1,24,64.875,1.3,73.5,63.4,57.7,33.1,31.8,38.2,35.3,31.7,31.8,29.3,28.4,77.93,37.51,tactics/4-2-3-1_false 9/4-2-3-1_false 9.tct,https://champman0102.co.uk/viewtopic.php?p=163224#p163224
-7,4-2-3-1 kgp,alex91,4-0-2-3-1,24,64.389,1.5,75.0,60.8,57.4,34.1,30.2,39.1,36.0,32.3,28.5,31.0,26.3,77.28,37.53,tactics/4-2-3-1 kgp/4-2-3-1 kgp.tct,https://champman0102.co.uk/viewtopic.php?t=10184
-8,4-2-3-1_Classic,onur8181,4-0-2-3-1,85,63.871,0.7,71.7,62.5,57.4,32.3,31.6,37.3,34.4,31,31.5,28.6,28.8,73.5,35.6,tactics/4-2-3-1_Classic/4-2-3-1_Classic.tct,https://champman0102.co.uk/viewtopic.php?p=176567#p176567
-9,4-2-3-1_tsc,onur8181,4-0-2-3-1,25,63.507,1.6,71.5,61.7,57.3,32.2,31.3,36.9,34.6,30.9,30.8,28.9,28.4,79.36,41.24,tactics/4-2-3-1_tsc/4-2-3-1_tsc.tct,https://champman0102.co.uk/viewtopic.php?p=160423#p160423
-10,4-2-3-1 EA,scemoka,4-0-2-3-1,25,63.36,1.5,73.4,60.0,56.6,32.6,30.8,38.2,35.2,31.0,29.1,28.6,28.0,72.44,35.77,tactics/4-2-3-1 EA/4-2-3-1 EA.tct,https://champman0102.co.uk/viewtopic.php?p=89905#p89905
-11,4-2-3-1_basic,onur8181,4-0-2-3-1,24,60.639,1.2,68.2,57.7,56.0,32.0,28.6,37.0,31.3,30.5,27.2,28.7,27.3,70.68,38.31,tactics/4-2-3-1_basic/4-2-3-1_basic.tct,https://champman0102.co.uk/viewtopic.php?p=173022#p173022
+3,4141tapani_iodine (HP2),alex91,4-1-2-2-1,25,68.013,1.6,78.0,64.3,61.8,35.1,32.9,40.8,37.1,32.7,31.6,31.8,30.0,79.32,33.36,tactics/4141tapani_iodine (HP2)/4141tapani_iodine (HP2).tct,
+4,262 MMJ,scemoka,2-1-5-0-2,25,67.667,1.4,76.9,66.8,59.3,33.1,34.6,38.4,38.5,32.5,34.2,28.4,30.9,90.93,42.56,tactics/262 MMJ/262 MMJ.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2174
+5,TheRichardMolloy,Nick+Co,2-2-3-1-2,25,66.907,1.2,78.0,63.2,59.5,32.6,34.3,39.0,39.1,29.1,34.0,29.8,29.8,92.89,41.97,tactics/TheRichardMolloy/TheRichardMolloy.tct,https://champman0102.co.uk/viewtopic.php?p=168243#p168243
+6,3412,?,3-0-4-1-2,25,66.893,1.4,77.6,65.6,57.4,32.2,34.7,38.6,39.0,31.8,33.9,26.2,31.3,88.43,41.91,tactics/3412/3412.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1988
+7,4-3-1-2 carL,scemoka,4-0-3-1-2,25,66.88,1.1,76.9,64.5,59.3,34.1,32.8,39.5,37.4,32.7,31.8,30.2,29.1,75.33,31.61,tactics/4-3-1-2 carL/4-3-1-2 carL.tct,
+8,21412_att,?,2-1-4-1-2,25,66.747,1.4,78.2,64.2,57.8,32.5,34.2,38.8,39.4,30.5,33.7,28.3,29.4,89.37,42.69,tactics/21412_att/21412_att.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2309
+9,3-5-2 vo,onur8181,3-0-4-1-2,25,66.68,1.1,76.6,63.2,60.2,32.5,34.2,37.7,39.0,30.2,33.0,29.5,30.7,85.39,39.47,tactics/3-5-2 vo/3-5-2 vo.tct,https://champman0102.co.uk/viewtopic.php?p=157963#p157963
+10,2-6-2 MM,scemoka,2-1-5-0-2,25,66.053,1.5,75.1,61.9,61.2,32.9,33.2,38.2,36.9,29.8,32.1,30.6,30.5,87.97,42.69,tactics/2-6-2 MM/2-6-2 MM.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1646
+11,262 MMC v2,scemoka,2-1-5-0-2,25,65.933,1.6,77,63.3,57.5,32.0,33.9,39.2,37.8,29.5,33.8,27.3,30.2,89.77,43.8,tactics/262 MMC v2/262 MMC v2.tct,https://champman0102.co.uk/viewtopic.php?p=90640#p90640
+12,262 MMJ v3,manuchao,2-1-5-0-2,25,65.867,1.3,76.4,62.7,58.5,31.8,34.0,38.1,38.4,30.0,32.7,27.4,31.0,88.37,42.55,tactics/262 MMJ v3/262 MMJ v3.tct,
+13,4321,^Jack^,4-0-3-2-1,25,65.36,1.1,75.4,63,57.7,32.5,32.9,39.2,36.2,30.5,32.5,27.9,29.8,81.6,38.33,tactics/4321/4321.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1216
+14,A6,zionmaster,3-0-5-0-2,25,65.333,1.5,76.4,61.9,57.7,32.4,32.9,38.5,37.9,30.4,31.6,28.4,29.3,79.95,35.57,tactics/A6/A6.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2290
+15,442tapani_6e (HP),alex91,4-0-4-0-2,25,65.32,1.2,75.4,62.6,58,33.1,32.3,37.8,37.6,32.0,30.6,29.5,28.5,73.87,33.47,tactics/442tapani_6e (HP)/442tapani_6e (HP).tct,https://champman0102.co.uk/viewtopic.php?f=30&p=28440#p28440
+16,4231_att,onur8181,4-0-2-3-1,25,65.227,1.4,73.6,63.2,58.8,33.6,31.7,37.9,35.8,32.3,31.0,30.6,28.2,76.65,35.43,tactics/4231_att/4231_att.tct,https://champman0102.co.uk/viewtopic.php?p=172287#p172287
+17,3-6-1 iod,scemoka,3-1-5-0-1,25,65.147,1.5,76.3,62.6,56.6,33.4,31.7,39.6,36.7,31.0,31.6,29.8,26.8,73.96,34.21,tactics/3-6-1 iod/3-6-1 iod.tct,https://champman0102.co.uk/viewtopic.php?p=92043#p92043
+18,2-6-2 rho,scemoka,2-1-4-1-2,25,65.147,1.2,77.2,62.7,55.5,32.4,32.8,40.1,37.2,30.6,32.1,26.4,29.1,77.79,35.05,tactics/2-6-2 rho/2-6-2 rho.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2051
+19,Teste v3.2,Aluninho,3-0-5-0-2,25,65.133,1.7,77.6,60.8,57.1,31.6,33.6,38.5,39.1,29.2,31.6,27.1,30,84.15,40.05,tactics/Teste v3.2/Teste v3.2.tct,https://champman0102.co.uk/viewtopic.php?p=111318#p111318
+20,4231_Tapani Iodine,onur8181,4-0-2-3-1,25,65.093,1.5,71.7,65.6,58.0,34.0,31.1,38.1,33.6,33.6,32.0,30.2,27.8,72.45,31.73,tactics/4231_Tapani Iodine/4231_Tapani Iodine.tct,https://champman0102.co.uk/viewtopic.php?p=167823#p167823
+21,TESTIRANJE,^Jack^,3-0-4-1-2,25,64.92,1.0,77.3,62.8,54.7,32.1,32.8,39.3,38.0,30.1,32.7,26.9,27.8,84.03,40.31,tactics/TESTIRANJE/TESTIRANJE.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1195
+22,Rabuja 4-2-3-1,RABUJA,4-2-3-0-1,25,64.88,1.2,72.6,64.5,57.6,33.8,31.0,38.1,34.5,33.5,31.0,29.9,27.6,70.65,31.28,tactics/Rabuja 4-2-3-1/Rabuja 4-2-3-1.tct,https://champman0102.co.uk/viewtopic.php?p=82292#p82292
+23,4-2-3-1_false 9,onur8181,4-0-4-1-1,24,64.875,1.3,73.5,63.4,57.7,33.1,31.8,38.2,35.3,31.7,31.8,29.3,28.4,77.93,37.51,tactics/4-2-3-1_false 9/4-2-3-1_false 9.tct,https://champman0102.co.uk/viewtopic.php?p=163224#p163224
+24,433_Total Football,onur8181,4-0-3-0-3,25,64.747,1.1,75.1,62.1,57,31.3,33.5,36.9,38.2,31.1,31,25.8,31.2,79.64,39.35,tactics/433_Total Football/433_Total Football.tct,https://champman0102.co.uk/viewtopic.php?p=158522#p158522
+25,4-1-2-1-2 hp,scemoka,4-1-2-1-2,25,64.493,1.3,75.3,61.3,56.9,33.3,31.2,39.2,36.1,31.9,29.4,28.8,28.1,78.27,37.65,tactics/4-1-2-1-2 hp/4-1-2-1-2 hp.tct,https://champman0102.co.uk/viewtopic.php?p=90002#p90002
+26,433 tapani (HP),alex91,4-1-2-0-3,25,64.427,1.7,73.6,62.6,57.2,33.1,31.4,38.4,35.1,32.7,29.8,28,29.2,74.21,33.81,tactics/433 tapani (HP)/433 tapani (HP).tct,https://champman0102.co.uk/viewtopic.php?f=30&t=3915
+27,4-2-3-1 kgp,alex91,4-0-2-3-1,24,64.389,1.5,75.0,60.8,57.4,34.1,30.2,39.1,36.0,32.3,28.5,31.0,26.3,77.28,37.53,tactics/4-2-3-1 kgp/4-2-3-1 kgp.tct,https://champman0102.co.uk/viewtopic.php?t=10184
+28,4132 giopos,giopos,4-1-3-0-2,25,64.147,1.4,73.6,59.9,58.9,33.2,30.9,38.6,35.1,30.7,29.2,30.3,28.6,73.31,34.03,tactics/4132 giopos/4132 giopos.tct,
+29,4-3-3_Sarri,onur8181,4-1-2-0-3,25,64.053,1.3,74.2,61.8,56.2,31.3,32.7,37.1,37.1,30.3,31.4,26.6,29.6,75.24,36.92,tactics/4-3-3_Sarri/4-3-3_Sarri.tct,https://champman0102.co.uk/viewtopic.php?p=166837#p166837
+30,BoredOne1,Haniel,4-0-4-1-1,25,64.013,1.4,71.7,64.0,56.4,33.3,30.7,38.3,33.4,32.9,31.0,28.8,27.6,74.37,35.49,tactics/BoredOne1/BoredOne1.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2167
+31,MM hpi,scemoka,3-0-5-0-2,25,64.0,1.3,76.6,60.9,54.4,30.6,33.4,37.8,38.8,29.2,31.7,24.8,29.7,83.51,42.68,tactics/MM hpi/MM hpi.tct,https://champman0102.co.uk/viewtopic.php?p=68824#p68824
+32,4-2-3-1_Classic,onur8181,4-0-2-3-1,85,63.871,0.7,71.7,62.5,57.4,32.3,31.6,37.3,34.4,31,31.5,28.6,28.8,73.5,35.6,tactics/4-2-3-1_Classic/4-2-3-1_Classic.tct,https://champman0102.co.uk/viewtopic.php?p=176567#p176567
+33,4-2-3-1_tsc,onur8181,4-0-2-3-1,25,63.507,1.6,71.5,61.7,57.3,32.2,31.3,36.9,34.6,30.9,30.8,28.9,28.4,79.36,41.24,tactics/4-2-3-1_tsc/4-2-3-1_tsc.tct,https://champman0102.co.uk/viewtopic.php?p=160423#p160423
+34,4-2-3-1 EA,scemoka,4-0-2-3-1,25,63.36,1.5,73.4,60.0,56.6,32.6,30.8,38.2,35.2,31.0,29.1,28.6,28.0,72.44,35.77,tactics/4-2-3-1 EA/4-2-3-1 EA.tct,https://champman0102.co.uk/viewtopic.php?p=89905#p89905
+35,PAS Giannina 4-4-2 WW v26,TS Spectral,4-0-4-0-2,25,63.32,1.3,73.6,60.1,56.3,30.7,32.6,36.7,36.9,28.7,31.4,26.7,29.6,72.87,35.01,tactics/PAS Giannina 4-4-2 WW v26/PAS Giannina 4-4-2 WW v26.tct,
+36,4-3-3 dnt,scemoka,4-1-2-0-3,25,63.213,1.4,73.8,59.8,56.0,33.0,30.2,38.5,35.4,31.6,28.2,28.9,27.1,67.05,29.95,tactics/4-3-3 dnt/4-3-3 dnt.tct,https://champman0102.co.uk/viewtopic.php?p=80764#p80764
+37,3511,?,3-0-5-1-1,25,63.173,1.3,73.7,61.6,54.2,31.8,31.4,37.7,36,30.5,31.1,27.1,27.1,74.91,37.55,tactics/3511/3511.tct,
+38,MM hpi v2,scemoka,3-0-5-0-2,25,63.16,1.4,73.9,60.8,54.8,30.3,32.9,37.0,36.9,28.5,32.2,25.4,29.4,81.11,42.91,tactics/MM hpi v2/MM hpi v2.tct,https://champman0102.co.uk/viewtopic.php?p=100032#p100032
+39,433 tapani (HP) 2,alex91,4-0-3-0-3,25,62.92,1.5,75.0,62.1,51.6,33.0,29.9,39.1,36.0,32.8,29.3,27.0,24.6,71.4,34.84,tactics/433 tapani (HP) 2/433 tapani (HP) 2.tct,
+40,433 Evolution,?,4-0-3-0-3,25,62.653,1.7,74.8,60.4,52.8,32.9,29.8,39.2,35.7,32.8,27.6,26.7,26.1,74.68,38.21,tactics/433 Evolution/433 Evolution.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1520
+41,Bielsa,scemoka,3-1-2-1-3,25,62.547,1.4,72.2,60.5,55.0,32.3,30.3,38.0,34.2,31.7,28.8,27.2,27.8,79.08,41.68,tactics/Bielsa/Bielsa.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1628
+42,Wilfort,Laudrup,4-0-3-0-3,25,61.813,1.2,70.5,61.9,53.1,30.6,31.2,35.4,35.0,30.8,31.1,25.7,27.4,76.01,41.21,tactics/Wilfort/Wilfort.tct,https://champman0102.co.uk/viewtopic.php?p=84211#p84211
+43,3-1-3-3 asc,scemoka,3-1-3-0-3,25,61.547,1.6,70.9,60.0,53.7,31.7,29.9,37.5,33.4,30.6,29.4,27,26.7,76.93,40.71,tactics/3-1-3-3 asc/3-1-3-3 asc.tct,https://champman0102.co.uk/viewtopic.php?p=78511#p78511
+44,2-1-3-1-3 (High Pressing),Desp,2-1-3-1-3,25,61.253,1.1,73.4,59.2,51.1,32.1,29.2,39.3,34.1,30.6,28.6,26.3,24.8,80.28,46.29,tactics/2-1-3-1-3 (High Pressing)/2-1-3-1-3 (High Pressing).tct,https://champman0102.co.uk/viewtopic.php?f=81&t=2058
+45,433_L9,?,4-0-3-0-3,25,60.933,1.8,72.3,59.6,50.9,30.8,30.2,38.6,33.7,29.0,30.6,24.6,26.3,75.25,39.95,tactics/433_L9/433_L9.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1978
+46,4-3-3_PSG,onur8181,4-1-2-2-1,25,60.787,1.4,70.5,57.6,54.2,30.7,30.1,36,34.5,29.1,28.5,26.8,27.4,76.49,42.56,tactics/4-3-3_PSG/4-3-3_PSG.tct,https://champman0102.co.uk/viewtopic.php?p=158267#p158267
+47,4-2-3-1_basic,onur8181,4-0-2-3-1,24,60.639,1.2,68.2,57.7,56.0,32.0,28.6,37.0,31.3,30.5,27.2,28.7,27.3,70.68,38.31,tactics/4-2-3-1_basic/4-2-3-1_basic.tct,https://champman0102.co.uk/viewtopic.php?p=173022#p173022
+48,262 MMJ - 3 Atacantes,FELIGOL,2-1-4-0-3,25,60.067,1.3,72.3,57,50.9,29.8,30.3,37.0,35.2,28.2,28.8,24.1,26.8,81.25,47.71,tactics/262 MMJ - 3 Atacantes/262 MMJ - 3 Atacantes.tct,https://champman0102.co.uk/viewtopic.php?p=82292#p82292
+49,433CJF,?,4-0-3-0-3,25,59.747,1.8,71.4,56.8,51,30.9,28.9,37.3,34.2,29.2,27.6,26.2,24.8,68.36,36.32,tactics/433CJF/433CJF.tct,https://champman0102.co.uk/viewtopic.php?f=81&t=1906
+50,Sennels,Laudrup,4-0-3-0-3,25,58.88,1.5,70.2,57.0,49.4,29.3,29.6,35.9,34.4,28.1,28.9,23.8,25.5,70.32,41.63,tactics/Sennels/Sennels.tct,https://champman0102.co.uk/viewtopic.php?p=84211#p84211

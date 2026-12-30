@@ -1,8 +1,8 @@
-# 1-3-3w-3-0 Headless Diamond v3
+# 1-3-3w-3-0 Headless Diamond v2
 
 By lerio2.
 
-* [Download the tactic](1-3-3w-3-0%20Headless%20Diamond%20v3.tct)
+* [Download the tactic](1-3-3w-3-0%20Headless%20Diamond%20v2.tct)
 * [On the forum](https://champman0102.co.uk/viewtopic.php?p=176492#p176492)
 
 Points and goals are averages from the 30 league matches a season against AI clubs, so 90 points is the maximum. The number in brackets is the margin of error. Places and titles come from the final table, where my three clubs also play each other.
@@ -17,6 +17,6 @@ Points and goals are averages from the 30 league matches a season against AI clu
 | Udinese | 76.7 | 37.6 | 39.1 | 111.3 | 38.1 | 2.1 | 24 |
 | Frosinone | 72.1 | 34.9 | 37.2 | 101.3 | 41.1 | 2.9 | 4 |
 
-* [Every season](1-3-3w-3-0%20Headless%20Diamond%20v3_october_2026.csv)
-* [Every match, with the scorers, just as the game saved it](1-3-3w-3-0%20Headless%20Diamond%20v3_october_2026_matches.zip)
+* [Every season](1-3-3w-3-0%20Headless%20Diamond%20v2_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](1-3-3w-3-0%20Headless%20Diamond%20v2_october_2026_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)

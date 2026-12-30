@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](4-3-3_Sarri.csv)
 * [Every match, with the scorers, just as the game saved it](4-3-3_Sarri_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**64.1 points (±1.3)** in 25 seasons, 29th in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 74.2 | 37.1 | 37.1 | 87.0 | 29.2 | 1.2 | 21 |
+| Udinese | 61.8 | 30.3 | 31.4 | 72.5 | 39.3 | 3.6 | 2 |
+| Frosinone | 56.2 | 26.6 | 29.6 | 66.2 | 42.3 | 5.4 | 1 |
+
+* [Every season](4-3-3_Sarri_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](4-3-3_Sarri_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)

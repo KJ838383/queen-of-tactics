@@ -19,3 +19,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](PAS%20Giannina%204-4-2%20WW%20v26.csv)
 * [Every match, with the scorers, just as the game saved it](PAS%20Giannina%204-4-2%20WW%20v26_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**63.3 points (±1.3)** in 25 seasons, 35th in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 73.6 | 36.7 | 36.9 | 86.2 | 27.8 | 1.1 | 22 |
+| Udinese | 60.1 | 28.7 | 31.4 | 67.9 | 38.1 | 3.9 | 1 |
+| Frosinone | 56.3 | 26.7 | 29.6 | 64.4 | 39.1 | 5.4 | 0 |
+
+* [Every season](PAS%20Giannina%204-4-2%20WW%20v26_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](PAS%20Giannina%204-4-2%20WW%20v26_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)
