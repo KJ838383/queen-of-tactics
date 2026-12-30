@@ -6,7 +6,7 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 ## The top ten so far
 
-108 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
+109 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -23,11 +23,11 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 Ambush and Ambush Unleashed are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 108 tactics so far.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 109 tactics so far.
 
 ## The October 2026 league
 
-The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 107 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
+The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 108 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
