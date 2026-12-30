@@ -6,7 +6,7 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 ## The top ten so far
 
-The first round has only just started: more than 300 tactics will play, 25 seasons each, and the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
+The first round isn't over yet: 105 of more than 300 tactics have played so far, about 25 seasons each, and the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
