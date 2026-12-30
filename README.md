@@ -25,7 +25,7 @@ Points are the average of the three clubs from 30 matches a season against AI cl
 
 ## The October 2026 league
 
-The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 50 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
+The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 107 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -33,12 +33,12 @@ The same league on the October 2026 Data Update. The opponents use the AI tactic
 | 2 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
 | 3 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
 | 4 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
-| 5 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 66.9 (±1.2) | 25 | 78.0 | 63.2 | 59.5 |
-| 6 | [3412](tactics/3412/3412.tct) | ? | 66.9 (±1.4) | 25 | 77.6 | 65.6 | 57.4 |
-| 7 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 66.9 (±1.1) | 25 | 76.9 | 64.5 | 59.3 |
-| 8 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 66.7 (±1.4) | 25 | 78.2 | 64.2 | 57.8 |
-| 9 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 66.7 (±1.1) | 25 | 76.6 | 63.2 | 60.2 |
-| 10 | [2-6-2 MM](tactics/2-6-2%20MM/2-6-2%20MM.tct) | scemoka | 66.1 (±1.5) | 25 | 75.1 | 61.9 | 61.2 |
+| 5 | [Tie_iodine](tactics/Tie_iodine/Tie_iodine.tct) | scemoka | 67.3 (±1.6) | 25 | 77.0 | 65.0 | 60.0 |
+| 6 | [Centralized_Iodine](tactics/Centralized_Iodine/Centralized_Iodine.tct) | ? | 67.0 (±1.3) | 25 | 76.2 | 64.4 | 60.5 |
+| 7 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 66.9 (±1.2) | 25 | 78.0 | 63.2 | 59.5 |
+| 8 | [3412](tactics/3412/3412.tct) | ? | 66.9 (±1.4) | 25 | 77.6 | 65.6 | 57.4 |
+| 9 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 66.9 (±1.1) | 25 | 76.9 | 64.5 | 59.3 |
+| 10 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 66.7 (±1.4) | 25 | 78.2 | 64.2 | 57.8 |
 
 ## Test your own tactic
 

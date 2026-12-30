@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](4141tapani_iodine%20%28Wing%20Back-HP%29.csv)
 * [Every match, with the scorers, just as the game saved it](4141tapani_iodine%20%28Wing%20Back-HP%29_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**65.5 points (±1.3)** in 25 seasons, 20th in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 72.9 | 37.6 | 35.2 | 86.8 | 30.3 | 1.6 | 16 |
+| Udinese | 63.9 | 32.6 | 31.3 | 77.4 | 40.7 | 3.2 | 2 |
+| Frosinone | 59.6 | 29.1 | 30.5 | 71.8 | 41.3 | 4.6 | 1 |
+
+* [Every season](4141tapani_iodine%20%28Wing%20Back-HP%29_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](4141tapani_iodine%20%28Wing%20Back-HP%29_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)

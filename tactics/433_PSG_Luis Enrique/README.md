@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](433_PSG_Luis%20Enrique.csv)
 * [Every match, with the scorers, just as the game saved it](433_PSG_Luis%20Enrique_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**62.7 points (±1.5)** in 25 seasons, 71st in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 73.6 | 37.3 | 36.3 | 86.8 | 31.0 | 1.1 | 22 |
+| Udinese | 60.4 | 28.8 | 31.5 | 74.8 | 44.7 | 4.1 | 0 |
+| Frosinone | 54.0 | 26.3 | 27.7 | 67.4 | 45.0 | 6.1 | 0 |
+
+* [Every season](433_PSG_Luis%20Enrique_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](433_PSG_Luis%20Enrique_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)
