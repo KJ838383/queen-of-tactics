@@ -25,19 +25,20 @@ Points are the average of the three clubs from 30 matches a season against AI cl
 
 ## The October 2026 league
 
-The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 9 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
+The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 11 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
-| 1 | [4231_att](tactics/4231_att/4231_att.tct) | onur8181 | 65.2 (±1.4) | 25 | 73.6 | 63.2 | 58.8 |
-| 2 | [4231_Tapani Iodine](tactics/4231_Tapani%20Iodine/4231_Tapani%20Iodine.tct) | onur8181 | 65.1 (±1.5) | 25 | 71.7 | 65.6 | 58.0 |
-| 3 | [Rabuja 4-2-3-1](tactics/Rabuja%204-2-3-1/Rabuja%204-2-3-1.tct) | RABUJA | 64.9 (±1.2) | 25 | 72.6 | 64.5 | 57.6 |
-| 4 | [4-2-3-1_false 9](tactics/4-2-3-1_false%209/4-2-3-1_false%209.tct) | onur8181 | 64.9 (±1.3) | 24 | 73.5 | 63.4 | 57.7 |
-| 5 | [4-2-3-1 kgp](tactics/4-2-3-1%20kgp/4-2-3-1%20kgp.tct) | alex91 | 64.4 (±1.5) | 24 | 75.0 | 60.8 | 57.4 |
-| 6 | [4-2-3-1_Classic](tactics/4-2-3-1_Classic/4-2-3-1_Classic.tct) | onur8181 | 63.9 (±0.7) | 85 | 71.7 | 62.5 | 57.4 |
-| 7 | [4-2-3-1_tsc](tactics/4-2-3-1_tsc/4-2-3-1_tsc.tct) | onur8181 | 63.5 (±1.6) | 25 | 71.5 | 61.7 | 57.3 |
-| 8 | [4-2-3-1 EA](tactics/4-2-3-1%20EA/4-2-3-1%20EA.tct) | scemoka | 63.4 (±1.5) | 25 | 73.4 | 60.0 | 56.6 |
-| 9 | [4-2-3-1_basic](tactics/4-2-3-1_basic/4-2-3-1_basic.tct) | onur8181 | 60.6 (±1.2) | 24 | 68.2 | 57.7 | 56.0 |
+| 1 | [1-3-3w-3-0 Headless Diamond v3](tactics/1-3-3w-3-0%20Headless%20Diamond%20v3/1-3-3w-3-0%20Headless%20Diamond%20v3.tct) | lerio2 | 76.8 (±0.5) | 138 | 81.5 | 76.7 | 72.1 |
+| 2 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
+| 3 | [4231_att](tactics/4231_att/4231_att.tct) | onur8181 | 65.2 (±1.4) | 25 | 73.6 | 63.2 | 58.8 |
+| 4 | [4231_Tapani Iodine](tactics/4231_Tapani%20Iodine/4231_Tapani%20Iodine.tct) | onur8181 | 65.1 (±1.5) | 25 | 71.7 | 65.6 | 58.0 |
+| 5 | [Rabuja 4-2-3-1](tactics/Rabuja%204-2-3-1/Rabuja%204-2-3-1.tct) | RABUJA | 64.9 (±1.2) | 25 | 72.6 | 64.5 | 57.6 |
+| 6 | [4-2-3-1_false 9](tactics/4-2-3-1_false%209/4-2-3-1_false%209.tct) | onur8181 | 64.9 (±1.3) | 24 | 73.5 | 63.4 | 57.7 |
+| 7 | [4-2-3-1 kgp](tactics/4-2-3-1%20kgp/4-2-3-1%20kgp.tct) | alex91 | 64.4 (±1.5) | 24 | 75.0 | 60.8 | 57.4 |
+| 8 | [4-2-3-1_Classic](tactics/4-2-3-1_Classic/4-2-3-1_Classic.tct) | onur8181 | 63.9 (±0.7) | 85 | 71.7 | 62.5 | 57.4 |
+| 9 | [4-2-3-1_tsc](tactics/4-2-3-1_tsc/4-2-3-1_tsc.tct) | onur8181 | 63.5 (±1.6) | 25 | 71.5 | 61.7 | 57.3 |
+| 10 | [4-2-3-1 EA](tactics/4-2-3-1%20EA/4-2-3-1%20EA.tct) | scemoka | 63.4 (±1.5) | 25 | 73.4 | 60.0 | 56.6 |
 
 ## Test your own tactic
 
