@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](4-2-3-1%20EA.csv)
 * [Every match, with the scorers, just as the game saved it](4-2-3-1%20EA_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**63.4 points (±1.5)** in 25 seasons, 8th in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 73.4 | 38.2 | 35.2 | 83.1 | 28.1 | 1.2 | 22 |
+| Udinese | 60.0 | 31.0 | 29.1 | 69.7 | 40.1 | 4.2 | 0 |
+| Frosinone | 56.6 | 28.6 | 28.0 | 64.5 | 39.1 | 4.9 | 0 |
+
+* [Every season](4-2-3-1%20EA_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](4-2-3-1%20EA_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)

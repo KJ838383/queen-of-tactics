@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](4231_Tapani%20Iodine.csv)
 * [Every match, with the scorers, just as the game saved it](4231_Tapani%20Iodine_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**65.1 points (±1.5)** in 25 seasons, 2nd in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 71.7 | 38.1 | 33.6 | 81.1 | 25.1 | 1.5 | 16 |
+| Udinese | 65.6 | 33.6 | 32.0 | 71.3 | 34.4 | 3.1 | 3 |
+| Frosinone | 58.0 | 30.2 | 27.8 | 65.0 | 35.8 | 5.1 | 1 |
+
+* [Every season](4231_Tapani%20Iodine_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](4231_Tapani%20Iodine_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)

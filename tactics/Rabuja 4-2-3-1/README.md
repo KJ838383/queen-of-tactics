@@ -20,3 +20,17 @@ Points and goals are averages from the 30 league matches a season against AI clu
 * [Every season](Rabuja%204-2-3-1.csv)
 * [Every match, with the scorers, just as the game saved it](Rabuja%204-2-3-1_matches.zip)
 * [The league table](https://kj838383.github.io/queen-of-tactics/)
+
+## October 2026 update
+
+**64.9 points (±1.2)** in 25 seasons, 3rd in the league.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 72.6 | 38.1 | 34.5 | 80.6 | 24.8 | 1.4 | 19 |
+| Udinese | 64.5 | 33.5 | 31.0 | 67.7 | 32.1 | 2.8 | 4 |
+| Frosinone | 57.6 | 29.9 | 27.6 | 63.7 | 36.9 | 5.5 | 0 |
+
+* [Every season](Rabuja%204-2-3-1_october_2026.csv)
+* [Every match, with the scorers, just as the game saved it](Rabuja%204-2-3-1_october_2026_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/?league=2026)
