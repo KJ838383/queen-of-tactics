@@ -21,7 +21,7 @@ The first round has only just started: more than 300 tactics will play, 25 seaso
 | 9 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 75.2 (±0.7) | 25 | 84.8 | 75.0 | 65.9 |
 | 10 | [262 MMJ v3](tactics/262%20MMJ%20v3/262%20MMJ%20v3.tct) | manuchao | 75.0 (±1.0) | 25 | 84.7 | 73.8 | 66.4 |
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 48 of more than 300 tactics.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 105 of more than 300 tactics.
 
 ## The October 2026 league
 
