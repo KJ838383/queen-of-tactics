@@ -6,24 +6,24 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 ## The top ten so far
 
-107 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
+108 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 82.5 (±1.1) | 25 | 86.9 | 83.0 | 77.6 |
 | 2 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 82.5 (±0.9) | 25 | 85.7 | 83.4 | 78.3 |
-| 3 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
-| 4 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
-| 5 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
-| 6 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 76.3 (±1.1) | 25 | 84.0 | 77.3 | 67.6 |
-| 7 | [3412](tactics/3412/3412.tct) | ? | 75.8 (±0.9) | 25 | 84.6 | 74.4 | 68.5 |
-| 8 | [TESTIRANJE](tactics/TESTIRANJE/TESTIRANJE.tct) | ^Jack^ | 75.7 (±1.2) | 25 | 83.5 | 76.2 | 67.5 |
-| 9 | [Teste v3.2](tactics/Teste%20v3.2/Teste%20v3.2.tct) | Aluninho | 75.5 (±1.2) | 25 | 83.8 | 74.0 | 68.6 |
-| 10 | [2-6-2 MM](tactics/2-6-2%20MM/2-6-2%20MM.tct) | scemoka | 75.2 (±1.2) | 25 | 83.6 | 74.2 | 67.9 |
+| 3 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 78.7 (±1.3) | 25 | 87.2 | 80.4 | 68.5 |
+| 4 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
+| 5 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
+| 6 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
+| 7 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 76.3 (±1.1) | 25 | 84.0 | 77.3 | 67.6 |
+| 8 | [3412](tactics/3412/3412.tct) | ? | 75.8 (±0.9) | 25 | 84.6 | 74.4 | 68.5 |
+| 9 | [TESTIRANJE](tactics/TESTIRANJE/TESTIRANJE.tct) | ^Jack^ | 75.7 (±1.2) | 25 | 83.5 | 76.2 | 67.5 |
+| 10 | [Teste v3.2](tactics/Teste%20v3.2/Teste%20v3.2.tct) | Aluninho | 75.5 (±1.2) | 25 | 83.8 | 74.0 | 68.6 |
 
 Ambush and Ambush Unleashed are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 107 tactics so far.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 30 December 2026, 108 tactics so far.
 
 ## The October 2026 league
 

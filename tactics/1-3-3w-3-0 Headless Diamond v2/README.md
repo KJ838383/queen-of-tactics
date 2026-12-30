@@ -7,6 +7,20 @@ By lerio2.
 
 Points and goals are averages from the 30 league matches a season against AI clubs, so 90 points is the maximum. The number in brackets is the margin of error. Places and titles come from the final table, where my three clubs also play each other.
 
+## Original database
+
+**78.7 points (±1.3)** in 25 seasons.
+
+| Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Milan | 87.2 | 43.8 | 43.4 | 126.5 | 21.2 | 1.0 | 25 |
+| Perugia | 80.4 | 38.4 | 42.1 | 118.8 | 36.8 | 2.0 | 0 |
+| Modena | 68.5 | 32.7 | 35.8 | 104.8 | 51.0 | 3.5 | 0 |
+
+* [Every season](1-3-3w-3-0%20Headless%20Diamond%20v2.csv)
+* [Every match, with the scorers, just as the game saved it](1-3-3w-3-0%20Headless%20Diamond%20v2_matches.zip)
+* [The league table](https://kj838383.github.io/queen-of-tactics/)
+
 ## October 2026 update
 
 **76.8 points (±0.5)** in 138 seasons, 1st in the league.
