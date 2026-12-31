@@ -6,41 +6,41 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 ## The top ten so far
 
-110 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
+120 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 82.5 (±1.1) | 25 | 86.9 | 83.0 | 77.6 |
 | 2 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 82.5 (±0.9) | 25 | 85.7 | 83.4 | 78.3 |
 | 3 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 81.9 (±0.7) | 29 | 86.7 | 81.8 | 77.3 |
-| 4 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 78.7 (±1.3) | 25 | 87.2 | 80.4 | 68.5 |
-| 5 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
-| 6 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
-| 7 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
-| 8 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 76.3 (±1.1) | 25 | 84.0 | 77.3 | 67.6 |
-| 9 | [3412](tactics/3412/3412.tct) | ? | 75.8 (±0.9) | 25 | 84.6 | 74.4 | 68.5 |
-| 10 | [TESTIRANJE](tactics/TESTIRANJE/TESTIRANJE.tct) | ^Jack^ | 75.7 (±1.2) | 25 | 83.5 | 76.2 | 67.5 |
+| 4 | [Smoke Without Fire](tactics/Smoke%20Without%20Fire/Smoke%20Without%20Fire.tct) | KJ838383 | 80.8 (±0.8) | 29 | 87.0 | 81.1 | 74.5 |
+| 5 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 78.7 (±1.3) | 25 | 87.2 | 80.4 | 68.5 |
+| 6 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
+| 7 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
+| 8 | [4-1-2-1-2 ^Jack^](tactics/4-1-2-1-2%20%5EJack%5E/4-1-2-1-2%20%5EJack%5E.tct) | ^Jack^ | 76.4 (±1.2) | 25 | 83.4 | 78.9 | 67.0 |
+| 9 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
+| 10 | [4312](tactics/4312/4312.tct) | ? | 76.3 (±1.1) | 25 | 84.6 | 75.6 | 68.8 |
 
 Ambush, Ambush Unleashed and Ambush Central are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 31 December 2026, 110 tactics so far.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 31 December 2026, 120 tactics so far.
 
 ## The October 2026 league
 
-The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 110 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
+The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 120 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 76.8 (±0.5) | 138 | 81.5 | 76.7 | 72.1 |
 | 2 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 76.6 (±0.7) | 59 | 82.6 | 76.4 | 70.6 |
-| 3 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
-| 4 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 72.4 (±1.1) | 31 | 79.8 | 70.7 | 66.7 |
-| 5 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
-| 6 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
-| 7 | [Tie_iodine](tactics/Tie_iodine/Tie_iodine.tct) | scemoka | 67.3 (±1.6) | 25 | 77.0 | 65.0 | 60.0 |
-| 8 | [Centralized_Iodine](tactics/Centralized_Iodine/Centralized_Iodine.tct) | ? | 67.0 (±1.3) | 25 | 76.2 | 64.4 | 60.5 |
-| 9 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 66.9 (±1.2) | 25 | 78.0 | 63.2 | 59.5 |
-| 10 | [3412](tactics/3412/3412.tct) | ? | 66.9 (±1.4) | 25 | 77.6 | 65.6 | 57.4 |
+| 3 | [Smoke Without Fire](tactics/Smoke%20Without%20Fire/Smoke%20Without%20Fire.tct) | KJ838383 | 76.4 (±0.7) | 57 | 80.2 | 77.5 | 71.4 |
+| 4 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
+| 5 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 72.4 (±1.1) | 31 | 79.8 | 70.7 | 66.7 |
+| 6 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
+| 7 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
+| 8 | [4141tapani_iodine](tactics/4141tapani_iodine/4141tapani_iodine.tct) | Tapani | 67.5 (±1.5) | 25 | 77.7 | 64.3 | 60.6 |
+| 9 | [Tie_iodine](tactics/Tie_iodine/Tie_iodine.tct) | scemoka | 67.3 (±1.6) | 25 | 77.0 | 65.0 | 60.0 |
+| 10 | [Nagoya Grampus](tactics/Nagoya%20Grampus/Nagoya%20Grampus.tct) | Franz Ferdinand | 67.2 (±1.4) | 25 | 77.3 | 65.6 | 58.8 |
 
 ## Test your own tactic
 

@@ -21,7 +21,7 @@ Points and goals are averages from the 30 league matches a season against AI clu
 
 ## October 2026 update
 
-**62.6 points (±1.7)** in 25 seasons, 75th in the league.
+**62.6 points (±1.7)** in 25 seasons, 84th in the league.
 
 | Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
 |---|---:|---:|---:|---:|---:|---:|---:|
