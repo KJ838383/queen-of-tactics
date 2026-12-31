@@ -1,6 +1,6 @@
 # 4132 Marc
 
-By Laudrud.
+By Laudrup.
 
 * [Download the tactic](4132%20Marc.tct)
 * [On the forum](https://champman0102.co.uk/viewtopic.php?p=46324#p46324)
