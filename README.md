@@ -27,20 +27,20 @@ Points are the average of the three clubs from 30 matches a season against AI cl
 
 ## The October 2026 league
 
-The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 109 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
+The same league on the October 2026 Data Update. The opponents use the AI tactics from the update and play like clubs from England, Spain, Germany and France. 110 tactics have played there so far. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/?league=2026).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 76.8 (±0.5) | 138 | 81.5 | 76.7 | 72.1 |
 | 2 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 76.6 (±0.7) | 59 | 82.6 | 76.4 | 70.6 |
 | 3 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
-| 4 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
-| 5 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
-| 6 | [Tie_iodine](tactics/Tie_iodine/Tie_iodine.tct) | scemoka | 67.3 (±1.6) | 25 | 77.0 | 65.0 | 60.0 |
-| 7 | [Centralized_Iodine](tactics/Centralized_Iodine/Centralized_Iodine.tct) | ? | 67.0 (±1.3) | 25 | 76.2 | 64.4 | 60.5 |
-| 8 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 66.9 (±1.2) | 25 | 78.0 | 63.2 | 59.5 |
-| 9 | [3412](tactics/3412/3412.tct) | ? | 66.9 (±1.4) | 25 | 77.6 | 65.6 | 57.4 |
-| 10 | [4-3-1-2 carL](tactics/4-3-1-2%20carL/4-3-1-2%20carL.tct) | scemoka | 66.9 (±1.1) | 25 | 76.9 | 64.5 | 59.3 |
+| 4 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 72.4 (±1.1) | 31 | 79.8 | 70.7 | 66.7 |
+| 5 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
+| 6 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
+| 7 | [Tie_iodine](tactics/Tie_iodine/Tie_iodine.tct) | scemoka | 67.3 (±1.6) | 25 | 77.0 | 65.0 | 60.0 |
+| 8 | [Centralized_Iodine](tactics/Centralized_Iodine/Centralized_Iodine.tct) | ? | 67.0 (±1.3) | 25 | 76.2 | 64.4 | 60.5 |
+| 9 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 66.9 (±1.2) | 25 | 78.0 | 63.2 | 59.5 |
+| 10 | [3412](tactics/3412/3412.tct) | ? | 66.9 (±1.4) | 25 | 77.6 | 65.6 | 57.4 |
 
 ## Test your own tactic
 
