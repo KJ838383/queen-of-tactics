@@ -6,7 +6,7 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 
 ## The top ten so far
 
-120 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
+220 tactics have played so far, most of them 25 seasons. Many more will follow, old ones and new ones, so the places will still change with every new set. [The whole table is on the page](https://kj838383.github.io/queen-of-tactics/).
 
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -16,14 +16,14 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 | 4 | [Smoke Without Fire](tactics/Smoke%20Without%20Fire/Smoke%20Without%20Fire.tct) | KJ838383 | 80.8 (±0.8) | 29 | 87.0 | 81.1 | 74.5 |
 | 5 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 78.7 (±1.3) | 25 | 87.2 | 80.4 | 68.5 |
 | 6 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
-| 7 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
-| 8 | [4-1-2-1-2 ^Jack^](tactics/4-1-2-1-2%20%5EJack%5E/4-1-2-1-2%20%5EJack%5E.tct) | ^Jack^ | 76.4 (±1.2) | 25 | 83.4 | 78.9 | 67.0 |
-| 9 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
-| 10 | [4312](tactics/4312/4312.tct) | ? | 76.3 (±1.1) | 25 | 84.6 | 75.6 | 68.8 |
+| 7 | [4-1-2-1-2 o0opaulo0o](tactics/4-1-2-1-2%20o0opaulo0o/4-1-2-1-2%20o0opaulo0o.tct) | o0opaulo0o | 77.3 (±1.0) | 25 | 85.2 | 77.0 | 69.7 |
+| 8 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
+| 9 | [4132 Marc](tactics/4132%20Marc/4132%20Marc.tct) | Laudrud | 76.5 (±1.1) | 25 | 83.9 | 77.0 | 68.6 |
+| 10 | [4-1-2-1-2 ^Jack^](tactics/4-1-2-1-2%20%5EJack%5E/4-1-2-1-2%20%5EJack%5E.tct) | ^Jack^ | 76.4 (±1.2) | 25 | 83.4 | 78.9 | 67.0 |
 
 Ambush, Ambush Unleashed, Ambush Central and Smoke Without Fire are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
 
-Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 31 December 2026, 120 tactics so far.
+Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 31 December 2026, 220 tactics so far.
 
 ## The October 2026 league
 

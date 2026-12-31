@@ -9,13 +9,13 @@ Points and goals are averages from the 30 league matches a season against AI clu
 
 ## Original database
 
-**71.3 points (±1.3)** in 25 seasons.
+**70.9 points (±0.8)** in 50 seasons.
 
 | Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Milan | 82.9 | 41.4 | 41.4 | 97.8 | 15.8 | 1.0 | 25 |
-| Perugia | 69.4 | 35.4 | 34.0 | 78.3 | 31.8 | 2.7 | 0 |
-| Modena | 61.7 | 30.3 | 31.4 | 65.4 | 35.0 | 4.7 | 0 |
+| Milan | 82.8 | 41.3 | 41.5 | 98.3 | 16.2 | 1.0 | 50 |
+| Perugia | 69.4 | 35.1 | 34.3 | 78.9 | 31.5 | 2.6 | 0 |
+| Modena | 60.5 | 29.7 | 30.9 | 65.2 | 35.0 | 5.1 | 0 |
 
 * [Every season](4231_Tapani%20Iodine.csv)
 * [Every match, with the scorers, just as the game saved it](4231_Tapani%20Iodine_matches.zip)
