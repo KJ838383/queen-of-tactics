@@ -9,13 +9,13 @@ Points and goals are averages from the 30 league matches a season against AI clu
 
 ## Original database
 
-**81.9 points (±0.9)** in 30 seasons.
+**81.9 points (±0.7)** in 29 seasons.
 
 | Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Milan | 86.9 | 43.2 | 43.7 | 133.3 | 21.2 | 1.1 | 27 |
-| Perugia | 81.8 | 39.7 | 42.1 | 126.4 | 37.3 | 2.0 | 3 |
-| Modena | 77.1 | 38.1 | 39.0 | 120.8 | 47.0 | 2.9 | 0 |
+| Milan | 86.7 | 42.6 | 44.1 | 132.2 | 20.2 | 1.0 | 28 |
+| Perugia | 81.8 | 39.0 | 42.8 | 127.1 | 36.1 | 2.1 | 1 |
+| Modena | 77.3 | 36.8 | 40.6 | 119.5 | 44.7 | 2.9 | 0 |
 
 * [Every season](Ambush%20Central.csv)
 * [Every match, with the scorers, just as the game saved it](Ambush%20Central_matches.zip)
@@ -23,13 +23,13 @@ Points and goals are averages from the 30 league matches a season against AI clu
 
 ## October 2026 update
 
-**76.7 points (±0.7)** in 59 seasons, 2nd in the league.
+**76.6 points (±0.7)** in 59 seasons, 2nd in the league.
 
 | Club | Points | Home | Away | Goals for | Goals against | Average place | Titles |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Milan | 82.6 | 41.8 | 40.8 | 123.8 | 30.6 | 1.1 | 53 |
-| Udinese | 76.4 | 37.8 | 38.6 | 115.7 | 43.3 | 2.2 | 5 |
-| Frosinone | 71.1 | 35.1 | 36.0 | 102.6 | 45.4 | 3.1 | 1 |
+| Milan | 82.6 | 41.1 | 41.5 | 121.7 | 29.7 | 1.1 | 54 |
+| Udinese | 76.4 | 37.1 | 39.4 | 115.8 | 41.8 | 2.3 | 5 |
+| Frosinone | 70.6 | 34.6 | 36.1 | 103.6 | 45.5 | 3.2 | 0 |
 
 * [Every season](Ambush%20Central_october_2026.csv)
 * [Every match, with the scorers, just as the game saved it](Ambush%20Central_october_2026_matches.zip)

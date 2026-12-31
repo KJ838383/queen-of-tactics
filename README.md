@@ -12,7 +12,7 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 82.5 (±1.1) | 25 | 86.9 | 83.0 | 77.6 |
 | 2 | [Ambush](tactics/Ambush/Ambush.tct) | KJ838383 | 82.5 (±0.9) | 25 | 85.7 | 83.4 | 78.3 |
-| 3 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 81.9 (±0.9) | 30 | 86.9 | 81.8 | 77.1 |
+| 3 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 81.9 (±0.7) | 29 | 86.7 | 81.8 | 77.3 |
 | 4 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 78.7 (±1.3) | 25 | 87.2 | 80.4 | 68.5 |
 | 5 | [TheRichardMolloy](tactics/TheRichardMolloy/TheRichardMolloy.tct) | Nick+Co | 77.7 (±1.0) | 25 | 84.0 | 78.7 | 70.3 |
 | 6 | [21412_att](tactics/21412_att/21412_att.tct) | ? | 76.6 (±1.3) | 25 | 85.9 | 74.2 | 69.7 |
@@ -32,7 +32,7 @@ The same league on the October 2026 Data Update. The opponents use the AI tactic
 | | Tactic | Creator | Points | Seasons | Big | Mid | Small |
 |---:|---|---|---:|---:|---:|---:|---:|
 | 1 | [1-3-3w-3-0 Headless Diamond v2](tactics/1-3-3w-3-0%20Headless%20Diamond%20v2/1-3-3w-3-0%20Headless%20Diamond%20v2.tct) | lerio2 | 76.8 (±0.5) | 138 | 81.5 | 76.7 | 72.1 |
-| 2 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 76.7 (±0.7) | 59 | 82.6 | 76.4 | 71.1 |
+| 2 | [Ambush Central](tactics/Ambush%20Central/Ambush%20Central.tct) | KJ838383 | 76.6 (±0.7) | 59 | 82.6 | 76.4 | 70.6 |
 | 3 | [Ambush Unleashed](tactics/Ambush%20Unleashed/Ambush%20Unleashed.tct) | KJ838383 | 75.5 (±0.5) | 146 | 81.0 | 75.0 | 70.4 |
 | 4 | [4141tapani_iodine (HP2)](tactics/4141tapani_iodine%20%28HP2%29/4141tapani_iodine%20%28HP2%29.tct) | alex91 | 68.0 (±1.6) | 25 | 78.0 | 64.3 | 61.8 |
 | 5 | [262 MMJ](tactics/262%20MMJ/262%20MMJ.tct) | scemoka | 67.7 (±1.4) | 25 | 76.9 | 66.8 | 59.3 |
