@@ -21,7 +21,7 @@ A league of Championship Manager 01/02 tactics. Every tactic plays Serie A with 
 | 9 | [3-5-2 vo](tactics/3-5-2%20vo/3-5-2%20vo.tct) | onur8181 | 76.4 (±1.1) | 25 | 84.3 | 77.4 | 67.6 |
 | 10 | [4312](tactics/4312/4312.tct) | ? | 76.3 (±1.1) | 25 | 84.6 | 75.6 | 68.8 |
 
-Ambush, Ambush Unleashed and Ambush Central are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
+Ambush, Ambush Unleashed, Ambush Central and Smoke Without Fire are my own. I built Ambush in a very similar setup, so it's had home advantage. Would you like to see your tactic here? [Send it in on the forum](https://champman0102.co.uk/viewtopic.php?t=11283).
 
 Points are the average of the three clubs from 30 matches a season against AI clubs, so 90 is the maximum. The number in brackets is the margin of error. Updated 31 December 2026, 120 tactics so far.
 
